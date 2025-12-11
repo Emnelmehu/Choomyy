@@ -4,22 +4,44 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="shortcut icon" href="assets/favicon.ico" type="image/x-icon">
+  <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.rel='stylesheet'">
   <title>SpyTech Web Services</title>
   <style>
     /* Reset */
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: 'Segoe UI', Arial, sans-serif; background: linear-gradient(135deg, #fdfbfb, #ebedee); color: #333; line-height: 1.6; }
+    html, body { height: 100%; -webkit-text-size-adjust: 100%; }
+    body { 
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; 
+      background: -webkit-linear-gradient(135deg, #fdfbfb, #ebedee);
+      background: linear-gradient(135deg, #fdfbfb, #ebedee);
+      color: #333; 
+      line-height: 1.6; 
+    }
 
     /* Header */
     header.hey {
-      background: linear-gradient(135deg, #ff6a00, #ee0979); /* Orange → Rose vif */
+      background: -webkit-linear-gradient(135deg, #ff6a00, #ee0979);
+      background: linear-gradient(135deg, #ff6a00, #ee0979);
       color: #fff;
       padding: 50px 20px;
       text-align: center;
+      -webkit-box-shadow: 0 4px 12px rgba(0,0,0,0.2);
       box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      position: relative;
     }
     header.hey h1 { font-size: 2.5rem; margin-bottom: 10px; text-shadow: 2px 2px 6px rgba(0,0,0,0.3); }
     header.hey p { font-size: 1.2rem; opacity: 0.95; }
+
+    /* Social icons in header */
+    .social-header {
+      position: absolute;
+      top: 15px;
+      left: 20px;
+      display: flex;
+      gap: 12px;
+      font-size: 1.4rem;
+    }
+    .social-header a { color: #fff; }
 
     /* Sections */
     section {
@@ -28,6 +50,7 @@
       padding: 30px;
       max-width: 1000px;
       border-radius: 12px;
+      -webkit-box-shadow: 0 6px 16px rgba(0,0,0,0.1);
       box-shadow: 0 6px 16px rgba(0,0,0,0.1);
     }
     section h2 { color: #ff6a00; margin-bottom: 15px; font-size: 1.6rem; }
@@ -50,6 +73,7 @@
       text-align: left;
     }
     .pricing-table th {
+      background: -webkit-linear-gradient(135deg, #ff6a00, #ee0979);
       background: linear-gradient(135deg, #ff6a00, #ee0979);
       color: #fff;
     }
@@ -57,6 +81,7 @@
 
     /* Buttons */
     .cta {
+      background: -webkit-linear-gradient(135deg, #ff6a00, #ee0979);
       background: linear-gradient(135deg, #ff6a00, #ee0979);
       color: #fff;
       padding: 14px 22px;
@@ -64,11 +89,13 @@
       border-radius: 8px;
       display: inline-block;
       font-weight: 600;
+      -webkit-transition: transform 0.2s ease, -webkit-box-shadow 0.3s ease;
       transition: transform 0.2s ease, box-shadow 0.3s ease;
       text-align: center;
     }
     .cta:hover {
       transform: scale(1.05);
+      -webkit-box-shadow: 0 6px 14px rgba(0,0,0,0.25);
       box-shadow: 0 6px 14px rgba(0,0,0,0.25);
     }
 
@@ -86,7 +113,9 @@
       height: auto;
       border-radius: 10px;
       margin-top: 20px;
+      -webkit-box-shadow: 0 4px 12px rgba(0,0,0,0.15);
       box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      -webkit-user-drag: none;
     }
 
     /* Responsive */
@@ -100,6 +129,12 @@
 <body>
 
 <header class="hey">
+  <div class="social-header">
+    <a href="https://www.instagram.com/emnel_mehu?igsh=MWl0dGU5bnloc3Fydg%3D%3D&utm_source=qr" target="_blank"><i class="fab fa-instagram"></i></a>
+    <a href="https://www.tiktok.com/@emnel_mehu?_r=1&_t=ZS-927J6FDdInf" target="_blank"><i class="fab fa-tiktok"></i></a>
+    <a href="https://wa.me/18294375128" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    <a href="mailto:emnelmehu@gmail.com" target="_blank"><i class="fas fa-envelope"></i></a>
+  </div>
   <h1>SpyTech Web Services</h1>
   <p>Professional Digital Solutions for Your Business</p>
 </header>
@@ -143,6 +178,11 @@
       <td>Advanced website (5+ pages, admin panel, API), Domain + DNS, <strong>24 months hosting</strong>, SSL, Contact form + WhatsApp, Maintenance for 3 first months, <strong>Full database setup</strong></td>
       <td>$1200</td>
     </tr>
+    <tr>
+      <td>Custom Plan</td>
+      <td>Tailored website solution with all previous features plus any extra services requested by the client (advanced integrations, unique design, extended support, etc.)</td>
+      <td>Custom Price (X)</td>
+    </tr>
   </table>
 
   <p><strong>📝 Notes:</strong> All plans are flexible and pricing may vary based on your specific needs. <br>After the hosting duration and domain registration included in each plan ends, <strong>the business owner or organization is responsible for renewing and maintaining those services</strong>. However, we remain available as your loyal support team.</p>
@@ -178,6 +218,25 @@
 
   <img src="https://cdn.shopify.com/s/files/1/0703/2815/6327/files/DropshippingServices.jpg" alt="Dropshipping Services">
 </section>
+
+<footer style="background: -webkit-linear-gradient(135deg, #ff6a00, #ee0979); background: linear-gradient(135deg, #ff6a00, #ee0979); color: #fff; text-align: center; padding: 20px; margin-top: 40px;">
+  <p>Connect with us:</p>
+  <div style="margin-top: 10px; font-size: 1.5rem;">
+    <a href="https://www.instagram.com/emnel_mehu?igsh=MWl0dGU5bnloc3Fydg%3D%3D&utm_source=qr" target="_blank" style="color:#fff; margin:0 10px;">
+      <i class="fab fa-instagram"></i>
+    </a>
+    <a href="https://www.tiktok.com/@emnel_mehu?_r=1&_t=ZS-927J6FDdInf" target="_blank" style="color:#fff; margin:0 10px;">
+      <i class="fab fa-tiktok"></i>
+    </a>
+    <a href="https://wa.me/18294375128" target="_blank" style="color:#fff; margin:0 10px;">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+    <a href="mailto:emnelmehu@gmail.com" target="_blank" style="color:#fff; margin:0 10px;">
+      <i class="fas fa-envelope"></i>
+    </a>
+  </div>
+  <p style="margin-top:10px; font-size:0.9rem;">© 2026 SpyTech Web Services. All rights reserved.</p>
+</footer>
 
 </body>
 </html>
