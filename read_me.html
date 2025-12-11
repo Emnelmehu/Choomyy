@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" href="assets/favicon.ico" type="image/x-icon">
   <title>SpyTech – Git & Netlify Guide</title>
   <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.rel='stylesheet'">
   <style>
@@ -93,7 +94,7 @@
 
   <h2>✅ 1. Ajouter un nouveau fichier ou dossier</h2>
   <p>Place ton fichier ou dossier dans ton projet local :</p>
-  <code>C:\Users\emnel\Desktop\spytech_website_create\</code>
+  <code>C:\...\...\...\...\</code>
 
   <p>Exemples :</p>
   <ul>
@@ -148,6 +149,28 @@ git push origin main</pre>
 git commit -m "Rename old.html to new.html"
 git push origin main</pre>
 
+  <h2>✅ Étapes pour mettre à jour ton site (pas à pas)</h2>
+  <p>Voici le processus complet pour mettre à jour ton site SpyTech via PowerShell :</p>
+
+  <h3>1️⃣ Ouvre ton projet local</h3>
+  <pre>cd C:\...\...\...\...</pre>
+
+  <h3>2️⃣ Vérifie l’état de Git</h3>
+  <pre>git status</pre>
+  <p>👉 Cela te montre les fichiers modifiés (ex : <strong>index.html</strong>, <strong>maintenance-subscription.html</strong>).</p>
+
+  <h3>3️⃣ Ajoute les fichiers modifiés</h3>
+  <pre>git add .</pre>
+  <p>✅ Le <strong>.</strong> ajoute tous les fichiers modifiés ou nouveaux.</p>
+
+  <h3>4️⃣ Crée un commit avec un message clair</h3>
+  <pre>git commit -m "Update index.html and maintenance-subscription.html with new design and Safari compatibility"</pre>
+
+  <h3>5️⃣ Pousse vers GitHub</h3>
+  <pre>git push origin main</pre>
+
+  <p>✅ Une fois le push effectué, Netlify détecte automatiquement la mise à jour et déploie ton site.</p>
+
   <h2>✅ 5. Vérification sur Netlify</h2>
   <p>Après chaque push :</p>
   <ul>
@@ -170,7 +193,7 @@ git push origin main</pre>
 </div>
 
 <footer>
-  <p>© 2025 SpyTech Web Services</p>
+  <p>© 2026 SpyTech Web Services</p>
   <p>Guide officiel – Git & Netlify</p>
 </footer>
 
